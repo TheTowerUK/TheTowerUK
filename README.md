@@ -1,41 +1,57 @@
 # Paul Kerr
 
-### IT Infrastructure Project & Technical Governance Manager
+### Technical Delivery & Governance Manager
 
-**Infrastructure Delivery · TSA Compliance · Service Transition**
+**Technology Delivery · Technical Governance · Product Lifecycle Management · Operational Readiness**
 
 ## Professional Background
 
-An experienced IT Infrastructure Project and Technical Governance Manager with over 25 years of experience across IT infrastructure, project delivery, service transition and operational management within telecommunications, transport and enterprise environments.
+An experienced Technical Delivery & Governance Manager with over 25 years of experience across technology delivery, IT infrastructure, project management, service transition and operational management within telecommunications, transport and enterprise environments.
 
-My professional experience includes complex infrastructure delivery, technical governance, regulatory compliance, operational transformation and cross-functional stakeholder management.
+My professional experience encompasses complex technology and infrastructure delivery, technical governance, regulatory compliance, operational transformation and cross-functional stakeholder management.
+
+I focus on aligning business objectives with technical requirements, establishing effective delivery frameworks, managing risks and dependencies, and ensuring that technology solutions are delivered through controlled, sustainable and operationally effective processes.
+
+My approach combines structured delivery management with technical understanding, supporting informed decision-making, stakeholder collaboration and continuous improvement throughout the technology lifecycle.
 
 ## Core Professional Competencies
 
-- Technical Infrastructure Project Delivery
+- End-to-End Technology & Infrastructure Delivery
 - Technical Governance & Regulatory Compliance (TSA)
+- Product Lifecycle & Roadmap Management
+- Business Requirements & Technical Alignment
 - Stakeholder Management & Cross-functional Team Coordination
 - Risk, Issue & Dependency Management
 - Change Control & Operational Transformation
-- Service Transition & Operational Acceptance
+- Quality Assurance & Acceptance Management
+- Service Transition & Operational Readiness
 - Information Governance & Knowledge Management
 - Project Cost & Resource Management
+- Continuous Improvement & Operational Ownership
 
-## Personal Technology Projects
+## Independent Technology & Product Delivery
 
-Alongside my professional career, I undertake independent technology and AI-assisted software development projects, exploring practical solutions to personal, technical and operational requirements.
+**October 2025 – Present**
 
-These projects allow me to apply established project delivery and governance practices within a hands-on technology environment.
+Alongside my professional career, I independently manage a portfolio of personal technology initiatives, applying established delivery, governance and product management practices to practical business, technical and operational requirements.
 
-My approach includes:
+These initiatives provide an environment in which I take responsibility for the complete technology product lifecycle, from initial requirements and architectural decisions through to implementation, testing, release management and ongoing improvement.
 
-- Requirements definition and functional design
-- Structured development planning and milestone management
-- AI-assisted software development
-- Version control and change management
-- Functional testing and acceptance criteria
-- Technical documentation
-- Release management and continuous improvement
+My responsibilities include:
+
+- Product ownership, roadmap definition and prioritisation
+- Business requirements, functional design and scope management
+- Technical architecture and technology selection
+- Structured delivery planning and milestone management
+- Technical governance, security and risk management
+- AI-assisted engineering under human direction and oversight
+- Version control, configuration and change management
+- Quality assurance, functional testing and acceptance criteria
+- Technical documentation and architectural decision records
+- Release management and operational readiness
+- Ongoing product ownership and continuous improvement
+
+The repositories presented on this profile provide practical supporting evidence of these capabilities, demonstrating the application of professional delivery and governance principles within independent technology initiatives.
 
 ## Technologies & Platforms
 
@@ -43,18 +59,31 @@ My approach includes:
 
 PRINCE2 · ITIL · Jira · Confluence · SharePoint
 
-**Personal Technology & Development**
+**Technology Delivery & Development Platforms**
 
 Git · GitHub · PowerShell · JavaScript · TypeScript · HTML · CSS · Flutter · Dart · Cloudflare · Supabase
 
+**AI-Assisted Technology Delivery**
+
+AI-assisted requirements analysis, solution design, implementation, technical documentation, testing and continuous improvement, supported by defined development guardrails, human oversight and controlled acceptance processes.
+
 ## Professional Opportunities
 
-Available for contract engagements within London and the South East, including hybrid and remote opportunities.
+I am seeking permanent opportunities within London and the South East, including hybrid and remote working arrangements.
 
-Areas of interest include infrastructure project delivery, technical governance, regulatory compliance, operational transformation and service transition.
+My objective is to contribute to an organisation's long-term technology strategy, delivery roadmap and operational effectiveness, building sustainable stakeholder relationships and supporting continuous improvement beyond individual project deliverables.
+
+Areas of professional interest include:
+
+- Technical Delivery Management
+- Technology & Infrastructure Transformation
+- Technical Governance & Regulatory Compliance
+- Technology Product & Lifecycle Management
+- Service Transition & Operational Readiness
+- Operational Transformation & Continuous Improvement
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/paul-kerr-6844a46/)
 
 ---
 
-*The repositories presented on this GitHub profile relate to independent personal technology projects and are separate from my professional client engagements.*
+*The repositories presented on this GitHub profile relate to independent personal technology initiatives and are separate from my professional client engagements.*
